@@ -39,7 +39,8 @@ def require_api_key() -> str:
         raise SystemExit("GROQ_API_KEY is missing. Copy .env.example to .env and set it.")
     return GROQ_API_KEY
 
-GROQ_BASE_URL = "https://api.groq.com/openai/v1"
+GROQ_BASE_URL = "https://api.groq.com/openai/v1"   # REST endpoints
+GROQ_SDK_BASE_URL = "https://api.groq.com"          # the SDK appends /openai/v1 itself
 
 # --- Models ------------------------------------------------------------------
 # Requested defaults were llama-3.3-70b-versatile / openai-gpt-oss-120b, but the
@@ -63,7 +64,7 @@ RETRY_BACKOFF = (1, 2, 4, 8, 16)
 # --- Retrieval / chunking ----------------------------------------------------
 CHUNK_MAX_TOKENS = 400
 CHUNK_OVERLAP_TOKENS = 60
-CONTEXT_MAX_TOKENS = 3000
+CONTEXT_MAX_TOKENS = 2400
 VECTOR_TOP_K = 6
 ENTITY_LINK_MIN_SIM = 0.80
 MERGE_SIM = 0.92

@@ -117,12 +117,15 @@ def _read_cache(key: str) -> dict[str, Any] | None:
     if not p.exists():
         return None
     try:
-        return json.loads(p.read_text(encoding="utf-8"))
+        data = json.loads(p.read_text(encoding="utf-8"))
     except (json.JSONDecodeError, OSError):
         return None
+    return data if data.get("content") else None
 
 
 def _write_cache(key: str, data: dict[str, Any]) -> None:
+    if not data.get("content"):
+        return
     try:
         _cache_path(key).write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
     except OSError as exc:  # pragma: no cover - disk issues are environmental
@@ -137,7 +140,7 @@ def _client_get() -> Groq:
     global _client
     if _client is None:
         api_key = config.require_api_key()
-        _client = Groq(api_key=api_key, base_url=config.GROQ_BASE_URL, max_retries=0)
+        _client = Groq(api_key=api_key, base_url=config.GROQ_SDK_BASE_URL, max_retries=0)
     return _client
 
 
@@ -246,6 +249,10 @@ def chat(
     }
     if json_mode:
         kwargs["response_format"] = {"type": "json_object"}
+    if model.startswith("openai/gpt-oss"):
+        # gpt-oss spends hidden reasoning tokens; keep them low so JSON output
+        # is not truncated before content is emitted.
+        kwargs["reasoning_effort"] = "low"
 
     last_exc: Exception | None = None
     for attempt in range(config.MAX_RETRIES + 1):
@@ -282,8 +289,8 @@ def chat(
                 continue
             if status and 400 <= status < 500:
                 # e.g. JSON mode unsupported: retry once without response_format
-                if json_mode and "response_format" in kwargs:
-                    log.warning("model %s rejected json mode (%s); retrying plain", model, status)
+                if status == 400 and json_mode and "response_format" in kwargs:
+                    log.warning("model %s rejected json mode; retrying plain", model)
                     kwargs.pop("response_format")
                     continue
                 raise
