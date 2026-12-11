@@ -20,7 +20,7 @@ from pathlib import Path
 import numpy as np
 
 import config
-from kg.extract import load_extractions
+from kg.extract import evidence_in_chunk, load_extractions
 from kg.store import NetworkXGraphStore
 from qa import embed
 
@@ -114,6 +114,18 @@ def build_store(path_in: Path | None = None) -> NetworkXGraphStore:
         for t in rec.get("triples", []):
             subj = normalise_surface(t["subject"])
             obj = normalise_surface(t["object"])
+            # Dosage nodes must be verbatim substrings of their source chunk.
+            # LLMs often normalise doses ("5mg/2.5ml 6-8 hourly"), so fall back
+            # to the verbatim evidence span when the cleaned form is not present.
+            prov0 = t.get("provenance") or {}
+            if t["subject_type"] == "DosageRegimen":
+                ev = prov0.get("evidence", "")
+                if ev and not evidence_in_chunk(subj, ev):
+                    subj = normalise_surface(ev)
+            if t["object_type"] == "DosageRegimen":
+                ev = prov0.get("evidence", "")
+                if ev and not evidence_in_chunk(obj, ev):
+                    obj = normalise_surface(ev)
             if subj in STOP_SURFACES or obj in STOP_SURFACES:
                 continue
             if t["subject_type"] == "Condition" and is_noisy_condition(subj):
@@ -143,7 +155,10 @@ def build_store(path_in: Path | None = None) -> NetworkXGraphStore:
     canonical_label: dict[tuple[str, str], str] = {}
     for ntype, counter in mentions.items():
         surfaces = sorted(counter)
-        assign = _cluster_surfaces(surfaces, config.MERGE_SIM)
+        if ntype == "DosageRegimen":
+            assign = {s: s for s in surfaces}
+        else:
+            assign = _cluster_surfaces(surfaces, config.MERGE_SIM)
         cluster_counts: Counter = Counter()
         for s in surfaces:
             cluster_counts[assign[s]] += counter[s]

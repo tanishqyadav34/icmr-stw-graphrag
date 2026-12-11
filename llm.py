@@ -97,7 +97,16 @@ class _Throttle:
             time.sleep(min(wait, 60))
 
 
-_THROTTLE = _Throttle(config.MAX_REQUESTS_PER_MIN, config.TOKENS_PER_MIN)
+# Groq applies rate limits per model, so throttling must be per model too.
+_THROTTLES: dict[str, _Throttle] = {}
+_THROTTLE_LOCK = threading.Lock()
+
+
+def _throttle_for(model: str) -> _Throttle:
+    with _THROTTLE_LOCK:
+        if model not in _THROTTLES:
+            _THROTTLES[model] = _Throttle(config.MAX_REQUESTS_PER_MIN, config.TOKENS_PER_MIN)
+        return _THROTTLES[model]
 
 # --- cache -------------------------------------------------------------------
 def _cache_key(model: str, messages: list[dict[str, str]], json_mode: bool) -> str:
@@ -237,7 +246,7 @@ def chat(
             _USAGE[stage]["completion"] += cached.get("completion_tokens", 0)
         return cached["content"]
 
-    _THROTTLE.acquire(_estimate_tokens(messages))
+    _throttle_for(model).acquire(_estimate_tokens(messages))
     client = _client_get()
 
     kwargs: dict[str, Any] = {

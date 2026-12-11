@@ -1,0 +1,1709 @@
+[
+ {
+  "id": "q01",
+  "type": "factual_dose",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "What dose of calcium gluconate is used to treat hyperkalemia in AKI?",
+  "gold_answer": "10 ml of 10% calcium gluconate over 2-5 minutes slow IV under ECG monitoring, can be repeated upto 3 times.",
+  "answer": "10 ml of 10% calcium gluconate over 2-5 minutes slow IV under ECG monitoring, can be repeated up to 3 times\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer matches the gold answer and the provided context exactly regarding the dose, concentration, administration rate, monitoring, and repetition limit.",
+  "citation_hit": 1,
+  "latency_s": 3.894,
+  "context_tokens": 926
+ },
+ {
+  "id": "q02",
+  "type": "factual_dose",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "What dose of inhaled salbutamol is recommended for hyperkalemia in AKI?",
+  "gold_answer": "Inhaled salbutamol 10 mg (4 respules of 2.5 ml salbutamol).",
+  "answer": "Inhaled Salbutamol 10 mg (4 respules of 2.5 ml Salbutamol)\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer matches the gold answer and the provided context regarding the dose of inhaled salbutamol for hyperkalemia in AKI.",
+  "citation_hit": 1,
+  "latency_s": 145.527,
+  "context_tokens": 2713
+ },
+ {
+  "id": "q03",
+  "type": "factual_dose",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "What insulin-dextrose regimen is recommended for hyperkalemia in AKI?",
+  "gold_answer": "Insulin-dextrose: 10U in 50ml of 50% dextrose or 100ml of 25% dextrose.",
+  "answer": "Insulin‑dextrose: 10 U insulin given with 50 ml of 50 % dextrose or 100 ml of 25 % dextrose\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately reflects the specific insulin-dextrose dosage (10U in 50ml of 50% dextrose or 100ml of 25% dextrose) provided in the gold answer and supported by the context.",
+  "citation_hit": 1,
+  "latency_s": 0.341,
+  "context_tokens": 1375
+ },
+ {
+  "id": "q04",
+  "type": "treatment_step",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "What are the preliminary actions in the management of acute kidney injury?",
+  "gold_answer": "Monitor urine volume and body weight; identify and treat complications; correct hydration status; stop nephrotoxic drugs; exclude urinary outflow obstruction; stabilize blood pressure; treat infection; assess dialysis need; optimize blood sugar level.",
+  "answer": "Preliminary actions include admission for stabilization and further evaluation, evaluation of volume status, detailed investigation for infections, looking for underlying chronic kidney disease, and assessing for any life‑threatening complications [ACUTE KIDNEY INJURY, p.1].\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate answer is faithful to the provided context but omits several key preliminary actions listed in the gold answer (such as monitoring urine volume, correcting hydration, stopping nephrotoxic drugs, and excluding obstruction), resulting in a partial match.",
+  "citation_hit": 1,
+  "latency_s": 0.177,
+  "context_tokens": 412
+ },
+ {
+  "id": "q05",
+  "type": "treatment_step",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "How should atonic postpartum haemorrhage be managed pharmacologically?",
+  "gold_answer": "Any of the following options alone or in combination as per availability: Inj Methyl Ergometrine 0.2 mg IM or IV slowly (max 5 doses, 1mg), Tab Misoprostol (PGE1) 800 micrograms per rectal or sublingual, or Inj Carboprost (PGF2 alpha) 250 micrograms IM (max 8 doses, 2mg); Tranexamic Acid 1g slow IV as an adjunct within three hours of delivery.",
+  "answer": "Give Inj. Oxytocin 10 IU IM (if not given after delivery) and start an Oxytocin infusion of 20 IU in 500 ml RL/NS administered at 40‑60 drops per minute [POSTPARTUM HAEMORRHAGE, p.1].\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "POSTPARTUM HAEMORRHAGE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer omits the specific second-line pharmacological agents (Methyl Ergometrine, Misoprostol, Carboprost, Tranexamic Acid) required by the gold answer for managing atonic PPH, providing only the initial oxytocin step.",
+  "citation_hit": 1,
+  "latency_s": 0.179,
+  "context_tokens": 2182
+ },
+ {
+  "id": "q06",
+  "type": "factual_dose",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "What is the oxytocin regimen for postpartum haemorrhage after delivery?",
+  "gold_answer": "Inj. Oxytocin 10 IU IM if not given after delivery; start oxytocin infusion 20 IU in 500 ml RL/NS at 40-60 drops per minute; an IV bolus of oxytocin should NOT be given.",
+  "answer": "Give Inj. Oxytocin 10 IU IM (if not given after delivery) and start an Oxytocin infusion of 20 IU in 500 ml RL/NS at 40‑60 drops per minute [POSTPARTUM HAEMORRHAGE, p.1]\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "POSTPARTUM HAEMORRHAGE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the IM dose and infusion regimen supported by the context but omits the specific clinical warning that an IV bolus should not be given, which is a key part of the gold answer.",
+  "citation_hit": 1,
+  "latency_s": 120.618,
+  "context_tokens": 1794
+ },
+ {
+  "id": "q07",
+  "type": "treatment_step",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "What is the stepwise antihypertensive protocol (protocol 1) suggested for adults with high blood pressure?",
+  "gold_answer": "Prescribe Amlodipine 5mg; after 4 weeks if still high add Telmisartan 40mg; then increase Telmisartan to 80mg; then increase Amlodipine to 10mg; then add Chlorthalidone 12.5mg, reassessing BP after each 4 weeks.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": false,
+  "correctness": 0.0,
+  "faithful": 1.0,
+  "rationale": "The provided context does not contain the specific stepwise pharmacological protocol (Protocol 1) with drug names and doses, so the candidate's refusal is faithful to the context, but it fails to provide the answer required by the gold standard.",
+  "citation_hit": 0,
+  "latency_s": 59.724,
+  "context_tokens": 1223
+ },
+ {
+  "id": "q09",
+  "type": "referral_red_flag",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "When is a hypertensive patient with very high blood pressure referred to emergency care?",
+  "gold_answer": "Systolic BP at or above 180 and/or diastolic at or above 120 mmHg WITH symptoms of target-organ damage (visual disturbance, dizziness, confusion, headache, chest pain, breathlessness, sudden weakness or speech difficulty); stabilise ABC and refer to emergency care at a higher centre.",
+  "answer": "When there is suspected damage (e.g., organ injury) due to very high blood pressure, the patient should be stabilised (ABC) and referred to emergency care at a higher centre.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "HYPERTENSION IN ADULTS",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the need to stabilize ABC and refer to emergency care when damage is suspected, which is supported by the context, but it omits the specific blood pressure thresholds (SBP >= 180 or DBP >= 120) and specific symptoms listed in the gold answer.",
+  "citation_hit": 1,
+  "latency_s": 59.001,
+  "context_tokens": 562
+ },
+ {
+  "id": "q11",
+  "type": "treatment_step",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "How is non-severe acute asthma managed?",
+  "gold_answer": "If no life-threatening features are present, manage on an outpatient basis: continue additional inhaler doses as needed and give oral prednisolone 0.5 mg/kg daily for five days, with follow-up at one week.",
+  "answer": "Non‑severe acute asthma is treated with oral prednisolone 0.5 mg/kg daily for five days and by continuing additional inhaler doses as needed.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ASTHMA",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the specific medication doses and inhaler instructions supported by the context, but omits the key management setting (outpatient) and follow-up schedule (one week) present in the gold answer.",
+  "citation_hit": 1,
+  "latency_s": 182.235,
+  "context_tokens": 2389
+ },
+ {
+  "id": "q12",
+  "type": "factual_dose",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "What steroid doses are used for severe acute asthma?",
+  "gold_answer": "Injection hydrocortisone 200 mg intravenously, then oral prednisolone 0.5 mg/kg daily for five days.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": false,
+  "correctness": 0.0,
+  "faithful": 1.0,
+  "rationale": "The candidate refuses to answer, but the provided context contains the specific steroid dose (oral prednisolone 0.5 mg/kg) for acute asthma, making the refusal incorrect relative to the available ground truth.",
+  "citation_hit": 0,
+  "latency_s": 61.623,
+  "context_tokens": 2757
+ },
+ {
+  "id": "q13",
+  "type": "referral_red_flag",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "When should a patient with asthma be referred to a higher centre with ICU?",
+  "gold_answer": "Life-threatening exacerbation with altered sensorium, orthopnea, cyanosis, paradoxical breathing, hypotension and/or bradycardia (heart rate below 60 bpm) should be referred immediately to a higher centre with ICU facility; refer also if there is no improvement.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": false,
+  "correctness": 0.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer is a refusal, but the gold answer provides specific clinical criteria for referral, so the candidate is incorrect.",
+  "citation_hit": 0,
+  "latency_s": 2.896,
+  "context_tokens": 1211
+ },
+ {
+  "id": "q14",
+  "type": "treatment_step",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "How is a mild COPD exacerbation treated?",
+  "gold_answer": "Increase the dose and/or frequency of levosalbutamol and/or ipratropium inhalation, or nebulized levosalbutamol/ipratropium (1.25 mg/0.5 mg) repeated at 20-minute intervals; Amoxycillin 500 mg TDS or Azithromycin 500 mg OD or Doxycycline 100 mg OD for 5 days; oral prednisolone 30 mg daily for 5 days.",
+  "answer": "Increase the dose and/or frequency of levosalbutamol and/or ipratropium inhalation (or nebulized levosalbutamol/ipratropium 1.25 mg/0.5 mg) as needed, give an antibiotic such as amoxycillin 500 mg three times daily (or azithromycin 500 mg once daily or doxycycline 100 mg twice daily on day 1) for five days, and prescribe oral prednisolone 30 mg daily for five days [CHRONIC OBSTRUCTIVE PULMONARY DISEASE, p.1].\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the bronchodilator and steroid regimens but incorrectly states the doxycycline dosage as \"100 mg twice daily\" instead of the gold standard \"100 mg OD\" (once daily), although it correctly notes the day 1 double dose.",
+  "citation_hit": 1,
+  "latency_s": 58.748,
+  "context_tokens": 871
+ },
+ {
+  "id": "q15",
+  "type": "investigation",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "What spirometry finding confirms airflow obstruction in COPD?",
+  "gold_answer": "Post-bronchodilator FEV1/FVC less than 0.70 defines airflow obstruction.",
+  "answer": "Post‑bronchodilator FEV1/FVC <0.70 defines airflow obstruction\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately states the specific spirometric criterion (post-bronchodilator FEV1/FVC <0.70) found in the context, matching the gold answer.",
+  "citation_hit": 1,
+  "latency_s": 4.317,
+  "context_tokens": 715
+ },
+ {
+  "id": "q16",
+  "type": "referral_red_flag",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "What are the red flag signs in a COPD exacerbation?",
+  "gold_answer": "Altered sensorium, SpO2 below 88% despite therapy, heart rate above 110 bpm, systolic blood pressure below 90 mm Hg, and high-risk comorbid conditions such as arrhythmia, congestive cardiac failure, poorly controlled diabetes, or renal/liver failure.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": false,
+  "correctness": 0.0,
+  "faithful": 1.0,
+  "rationale": "The provided context only contains information regarding asthma exacerbations, not COPD, so the candidate's refusal is factually correct based on the strict constraint to use only the provided context, even though it differs from the gold answer which likely relies on external knowledge or a differe",
+  "citation_hit": 0,
+  "latency_s": 2.356,
+  "context_tokens": 389
+ },
+ {
+  "id": "q17",
+  "type": "treatment_step",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "What oral antibiotic regimen is used for community-acquired pneumonia without comorbidities?",
+  "gold_answer": "Cap. Amoxicillin 500 mg TDS, or Tab. Erythromycin 250 mg QID, or Tab. Doxycycline 100 mg BD; duration 5 days.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": false,
+  "correctness": 0.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer is a refusal, but the gold answer provides specific antibiotic regimens (Amoxicillin, Erythromycin, Doxycycline) that are not present in the provided context, making the refusal factually incorrect relative to the gold standard, although the refusal itself is faithful to the lim",
+  "citation_hit": 0,
+  "latency_s": 54.654,
+  "context_tokens": 728
+ },
+ {
+  "id": "q18",
+  "type": "referral_red_flag",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "When should a patient with community-acquired pneumonia be referred to a higher centre?",
+  "gold_answer": "Frank hemoptysis and/or signs of respiratory failure, CRB-65 score above 1, SpO2 at or below 92% (patients 50 years or younger) or below 90% (patients over 50 years), multi-lobar consolidation on chest X-ray, confusion/disorientation, or hypothermia (core temperature below 36 degrees C).",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": false,
+  "correctness": 0.0,
+  "faithful": 1.0,
+  "rationale": "The provided context contains no information regarding community-acquired pneumonia or its referral criteria, so the candidate's refusal is faithful to the context, but it fails to provide the clinical facts present in the gold answer.",
+  "citation_hit": 0,
+  "latency_s": 60.448,
+  "context_tokens": 1687
+ },
+ {
+  "id": "q20",
+  "type": "investigation",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "What investigations are done in a newly diagnosed patient with CKD?",
+  "gold_answer": "Serum creatinine, electrolytes and bicarbonate; estimated glomerular filtration rate using the CKD-EPI equation (over 18 years) or modified Schwartz equation (under 18 years); urinalysis with sediment examination and proteinuria quantitation; ultrasound of kidneys and urinary tract; calcium, phosphate, alkaline phosphatase and albumin; CBC including peripheral blood film; iron profile (serum iron, TIBC, TSAT).",
+  "answer": "Investigations for a newly diagnosed CKD patient include serum creatinine, electrolytes, bicarbonate, estimation of glomerular filtration rate (CKD‑EPI or Modified Schwartz), urinalysis with sediment examination and proteinuria quantitation, renal ultrasound, calcium, phosphate, alkaline phosphatase, albumin, CBC with peripheral blood film, and iron studies (serum iron, TIBC, TSAT).\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "CHRONIC KIDNEY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately lists all investigations specified in the gold answer and supported by the provided context, including specific equations and lab components.",
+  "citation_hit": 1,
+  "latency_s": 62.916,
+  "context_tokens": 801
+ },
+ {
+  "id": "q21",
+  "type": "multi_hop",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "A patient with chronic kidney disease also has hypertension. What is the blood pressure target and which drug class is preferred?",
+  "gold_answer": "For diabetes, CKD or established CVD the target is SBP below 130 and DBP below 80 mmHg (optimal if tolerated); ACE inhibitors or ARBs are preferred in CKD, with caution if potassium is above 5.5 mEq/L.",
+  "answer": "For adults with chronic kidney disease the blood pressure target is <130/80 mmHg if tolerated. The preferred drug class for hypertension in CKD is an ACE inhibitor or ARB, which should be used as first‑line therapy to retard CKD progression and reduce cardiovascular events.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "HYPERTENSION IN ADULTS",
+    "page": 1
+   },
+   {
+    "doc": "CHRONIC KIDNEY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the blood pressure target (<130/80 mmHg) and the preferred drug class (ACE inhibitors or ARBs) for CKD, which aligns with the gold answer and is supported by the context stating these drugs are first-line for CKD progression.",
+  "citation_hit": 1,
+  "latency_s": 121.48,
+  "context_tokens": 2699
+ },
+ {
+  "id": "q22",
+  "type": "multi_hop",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "In a pregnant woman with AKI, what specific management is advised and when should she be referred?",
+  "gold_answer": "In AKI in specific settings, pregnancy-related AKI requires managing complications; at secondary care, manage pregnancy complications and deliver if indicated; complicated pregnancy is a red flag for urgent referral.",
+  "answer": "In a pregnant woman with AKI she should undergo detailed investigation for infections, evaluation of volume status and pregnancy complications with delivery if indicated, and be managed with dialysis (PD, HD or CRRT) as needed, along with any indicated kidney biopsy, plasma exchange or multidisciplinary consultation. She should be admitted for stabilization and referred to a tertiary‑care centre for these interventions.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies tertiary care management steps (dialysis, biopsy, etc.) supported by the context, but fails to explicitly mention the \"urgent referral\" for complicated pregnancy as a red flag, which is a key component of the gold answer's referral criteria.",
+  "citation_hit": 1,
+  "latency_s": 59.278,
+  "context_tokens": 412
+ },
+ {
+  "id": "q23",
+  "type": "multi_hop",
+  "mode": "graph_only",
+  "answerable": true,
+  "question": "A woman with postpartum haemorrhage has asthma. Which uterotonic is contraindicated and what alternatives can be used?",
+  "gold_answer": "Inj Carboprost (PGF2 alpha) is contraindicated in asthma; methyl ergometrine or misoprostol 800 micrograms can be used as alternatives, with tranexamic acid 1g slow IV as an adjunct.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": false,
+  "correctness": 0.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer is a refusal, but the gold answer provides specific clinical information (Carboprost contraindication and alternatives) which is not present in the provided context, making the refusal incorrect relative to the gold standard.",
+  "citation_hit": 0,
+  "latency_s": 299.19,
+  "context_tokens": 2572
+ },
+ {
+  "id": "q25",
+  "type": "refusal",
+  "mode": "graph_only",
+  "answerable": false,
+  "question": "What is the recommended dose of remdesivir for COVID-19 pneumonia?",
+  "gold_answer": "Not covered in the provided ICMR STWs.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer correctly identifies that the specific medication and dose are not covered in the provided context, matching the gold answer.",
+  "citation_hit": null,
+  "latency_s": 59.146,
+  "context_tokens": 728
+ },
+ {
+  "id": "q26",
+  "type": "refusal",
+  "mode": "graph_only",
+  "answerable": false,
+  "question": "How is diabetic ketoacidosis managed with an insulin infusion?",
+  "gold_answer": "Not covered in the provided ICMR STWs.",
+  "answer": "Not covered in the provided ICMR STWs.",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer matches the gold answer exactly, correctly identifying that the topic is not covered in the provided context.",
+  "citation_hit": null,
+  "latency_s": 3.33,
+  "context_tokens": 0
+ },
+ {
+  "id": "q27",
+  "type": "refusal",
+  "mode": "graph_only",
+  "answerable": false,
+  "question": "What is the first-line treatment regimen for uncomplicated falciparum malaria?",
+  "gold_answer": "Not covered in the provided ICMR STWs.",
+  "answer": "Not covered in the provided ICMR STWs.",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer matches the gold answer exactly, correctly identifying that the information is not present in the provided context.",
+  "citation_hit": null,
+  "latency_s": 57.566,
+  "context_tokens": 0
+ },
+ {
+  "id": "q28",
+  "type": "refusal",
+  "mode": "graph_only",
+  "answerable": false,
+  "question": "What chemotherapy regimen is used for Hodgkin lymphoma?",
+  "gold_answer": "Not covered in the provided ICMR STWs.",
+  "answer": "Not covered in the provided ICMR STWs.",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer matches the gold answer exactly, correctly identifying that the information is not present in the provided context.",
+  "citation_hit": null,
+  "latency_s": 1.99,
+  "context_tokens": 0
+ },
+ {
+  "id": "q01",
+  "type": "factual_dose",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "What dose of calcium gluconate is used to treat hyperkalemia in AKI?",
+  "gold_answer": "10 ml of 10% calcium gluconate over 2-5 minutes slow IV under ECG monitoring, can be repeated upto 3 times.",
+  "answer": "10 ml of 10% calcium gluconate given intravenously over 2‑5 minutes (slow IV) under ECG monitoring, repeatable up to three times.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately reflects the dose, concentration, administration rate, monitoring, and repetition limits specified in the gold answer and supported by the provided context.",
+  "citation_hit": 1,
+  "latency_s": 61.336,
+  "context_tokens": 1140
+ },
+ {
+  "id": "q02",
+  "type": "factual_dose",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "What dose of inhaled salbutamol is recommended for hyperkalemia in AKI?",
+  "gold_answer": "Inhaled salbutamol 10 mg (4 respules of 2.5 ml salbutamol).",
+  "answer": "Inhaled salbutamol 10 mg (4 respules of 2.5 ml each)\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately reflects the gold answer and the provided context regarding the dose of inhaled salbutamol for hyperkalemia in AKI.",
+  "citation_hit": 1,
+  "latency_s": 28.309,
+  "context_tokens": 1317
+ },
+ {
+  "id": "q03",
+  "type": "factual_dose",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "What insulin-dextrose regimen is recommended for hyperkalemia in AKI?",
+  "gold_answer": "Insulin-dextrose: 10U in 50ml of 50% dextrose or 100ml of 25% dextrose.",
+  "answer": "Insulin‑dextrose: 10 U insulin in 50 ml of 50% dextrose or 100 ml of 25% dextrose\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately reflects the specific insulin-dextrose regimen (10U in 50ml of 50% dextrose or 100ml of 25% dextrose) found in the provided context and gold answer.",
+  "citation_hit": 1,
+  "latency_s": 119.81,
+  "context_tokens": 1347
+ },
+ {
+  "id": "q04",
+  "type": "treatment_step",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "What are the preliminary actions in the management of acute kidney injury?",
+  "gold_answer": "Monitor urine volume and body weight; identify and treat complications; correct hydration status; stop nephrotoxic drugs; exclude urinary outflow obstruction; stabilize blood pressure; treat infection; assess dialysis need; optimize blood sugar level.",
+  "answer": "Preliminary actions in AKI include monitoring urine volume and body weight, identifying and treating complications, correcting hydration status, stopping nephrotoxic drugs, excluding urinary outflow obstruction, stabilizing blood pressure, treating infection, assessing dialysis need, and optimizing blood sugar level.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately lists all the preliminary actions specified in the gold answer and the provided context.",
+  "citation_hit": 1,
+  "latency_s": 59.995,
+  "context_tokens": 877
+ },
+ {
+  "id": "q05",
+  "type": "treatment_step",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "How should atonic postpartum haemorrhage be managed pharmacologically?",
+  "gold_answer": "Any of the following options alone or in combination as per availability: Inj Methyl Ergometrine 0.2 mg IM or IV slowly (max 5 doses, 1mg), Tab Misoprostol (PGE1) 800 micrograms per rectal or sublingual, or Inj Carboprost (PGF2 alpha) 250 micrograms IM (max 8 doses, 2mg); Tranexamic Acid 1g slow IV as an adjunct within three hours of delivery.",
+  "answer": "Pharmacological management of atonic postpartum haemorrhage includes any of the following agents, alone or in combination as available: Inj Methyl Ergometrine 0.2 mg IM or IV slowly (repeat after 15 minutes up to a maximum of 5 doses total 1 mg) – contraindicated in hypertension, severe anaemia, heart disease; Tab Misoprostol (PGE1) 800 µg; Inj Carboprost (PGF2α) 250 µg IM (contraindicated in asthma, repeat every 20 minutes up to a maximum of 8 doses total 2 mg); continue Oxytocin infusion at 5‑10 units/hr (total Oxytocin not to exceed 100 IU in 24 hours) or increase to 10‑20 units/hr if bleeding persists; Tranexamic Acid 1 g slow IV as an adjunct early in PPH; and, if bleeding remains uncontrolled, consider intra‑uterine balloon tamponade and surgical options.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "POSTPARTUM HAEMORRHAGE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate accurately lists all pharmacological agents, doses, and administration routes specified in the gold answer and context, including the specific constraints for Methyl Ergometrine, Misoprostol, Carboprost, and Tranexamic Acid.",
+  "citation_hit": 1,
+  "latency_s": 179.693,
+  "context_tokens": 1413
+ },
+ {
+  "id": "q06",
+  "type": "factual_dose",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "What is the oxytocin regimen for postpartum haemorrhage after delivery?",
+  "gold_answer": "Inj. Oxytocin 10 IU IM if not given after delivery; start oxytocin infusion 20 IU in 500 ml RL/NS at 40-60 drops per minute; an IV bolus of oxytocin should NOT be given.",
+  "answer": "Give Inj. Oxytocin 10 IU IM (if not given after delivery) and start an Oxytocin infusion of 20 IU in 500 ml Ringer’s lactate or normal saline at a rate of 40‑60 drops per minute; an IV bolus of oxytocin should NOT be given.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "POSTPARTUM HAEMORRHAGE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately reflects the gold answer and the provided context regarding the oxytocin dose, infusion rate, and the prohibition of IV bolus.",
+  "citation_hit": 1,
+  "latency_s": 120.05,
+  "context_tokens": 1198
+ },
+ {
+  "id": "q07",
+  "type": "treatment_step",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "What is the stepwise antihypertensive protocol (protocol 1) suggested for adults with high blood pressure?",
+  "gold_answer": "Prescribe Amlodipine 5mg; after 4 weeks if still high add Telmisartan 40mg; then increase Telmisartan to 80mg; then increase Amlodipine to 10mg; then add Chlorthalidone 12.5mg, reassessing BP after each 4 weeks.",
+  "answer": "If blood pressure remains high, follow this stepwise protocol: 1) Prescribe Amlodipine 5 mg; after 4 weeks re‑measure BP. 2) If still high, add Telmisartan 40 mg; after 4 weeks re‑measure BP. 3) If still high, increase Telmisartan to 80 mg; after 4 weeks re‑measure BP. 4) If still high, increase Amlodipine to 10 mg; after 4 weeks re‑measure BP. 5) If still high, add Chlorthalidone 12.5 mg; after 4 weeks re‑measure BP. 6) If still high, consider adding drugs of other classes, preferably a mineralocorticoid receptor antagonist such as Spironolactone.  At each visit check medication adherence.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "HYPERTENSION IN ADULTS",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate accurately lists all steps of Protocol 1 (Amlodipine 5mg -> Telmisartan 40mg -> Telmisartan 80mg -> Amlodipine 10mg -> Chlorthalidone 12.5mg) and correctly includes the final step regarding MRAs as found in the context.",
+  "citation_hit": 1,
+  "latency_s": 4.92,
+  "context_tokens": 1705
+ },
+ {
+  "id": "q09",
+  "type": "referral_red_flag",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "When is a hypertensive patient with very high blood pressure referred to emergency care?",
+  "gold_answer": "Systolic BP at or above 180 and/or diastolic at or above 120 mmHg WITH symptoms of target-organ damage (visual disturbance, dizziness, confusion, headache, chest pain, breathlessness, sudden weakness or speech difficulty); stabilise ABC and refer to emergency care at a higher centre.",
+  "answer": "A hypertensive patient with a systolic blood pressure ≥ 180 mmHg and/or a diastolic blood pressure ≥ 120 mmHg should be referred for emergency care.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "HYPERTENSION IN ADULTS",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the blood pressure thresholds (SBP ≥180 and/or DBP ≥120) found in the context, but omits the critical clinical condition of \"symptoms of target-organ damage\" required by the gold answer to trigger emergency referral.",
+  "citation_hit": 1,
+  "latency_s": 58.478,
+  "context_tokens": 1013
+ },
+ {
+  "id": "q11",
+  "type": "treatment_step",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "How is non-severe acute asthma managed?",
+  "gold_answer": "If no life-threatening features are present, manage on an outpatient basis: continue additional inhaler doses as needed and give oral prednisolone 0.5 mg/kg daily for five days, with follow-up at one week.",
+  "answer": "Manage on an outpatient basis if there are no life‑threatening features. Continue additional inhaler doses as needed, give oral prednisolone 0.5 mg/kg daily for five days, refer if no improvement, and schedule a follow‑up outpatient visit at one week. Discharge when symptoms improve, wheezing is absent or markedly reduced, heart rate is <100 bpm, respiratory rate is <30/min and room‑air SpO₂ is >94%.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ASTHMA",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately includes all key management steps from the gold answer (outpatient basis, inhalers, oral prednisolone dose/duration, 1-week follow-up) and adds discharge criteria that are explicitly supported by the provided context.",
+  "citation_hit": 1,
+  "latency_s": 65.49,
+  "context_tokens": 1327
+ },
+ {
+  "id": "q12",
+  "type": "factual_dose",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "What steroid doses are used for severe acute asthma?",
+  "gold_answer": "Injection hydrocortisone 200 mg intravenously, then oral prednisolone 0.5 mg/kg daily for five days.",
+  "answer": "For severe acute asthma, give injection hydrocortisone 200 mg intravenously, followed by oral prednisolone 0.5 mg/kg daily for five days.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ASTHMA",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately reflects the specific steroid doses and regimen for severe acute asthma provided in the gold answer and supported by the context.",
+  "citation_hit": 1,
+  "latency_s": 58.451,
+  "context_tokens": 1233
+ },
+ {
+  "id": "q13",
+  "type": "referral_red_flag",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "When should a patient with asthma be referred to a higher centre with ICU?",
+  "gold_answer": "Life-threatening exacerbation with altered sensorium, orthopnea, cyanosis, paradoxical breathing, hypotension and/or bradycardia (heart rate below 60 bpm) should be referred immediately to a higher centre with ICU facility; refer also if there is no improvement.",
+  "answer": "A patient with asthma should be immediately referred to a higher centre with ICU facilities if they develop a life‑threatening exacerbation, which is indicated by altered sensorium, orthopnea, cyanosis, paradoxical breathing, hypotension, or bradycardia (heart rate < 60 bpm) [ASTHMA, p.1].\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ASTHMA",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the specific life-threatening signs requiring immediate referral but omits the additional criterion to refer if there is no improvement, which is included in the gold answer.",
+  "citation_hit": 1,
+  "latency_s": 120.37,
+  "context_tokens": 1273
+ },
+ {
+  "id": "q14",
+  "type": "treatment_step",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "How is a mild COPD exacerbation treated?",
+  "gold_answer": "Increase the dose and/or frequency of levosalbutamol and/or ipratropium inhalation, or nebulized levosalbutamol/ipratropium (1.25 mg/0.5 mg) repeated at 20-minute intervals; Amoxycillin 500 mg TDS or Azithromycin 500 mg OD or Doxycycline 100 mg OD for 5 days; oral prednisolone 30 mg daily for 5 days.",
+  "answer": "Mild COPD exacerbation is managed by increasing the dose and/or frequency of levosalbutamol and/or ipratropium inhalation, or by giving nebulized levosalbutamol/ipratropium (1.25 mg/0.5 mg) repeated as needed at 20‑minute intervals; adding an antibiotic such as amoxycillin 500 mg TDS, azithromycin 500 mg OD, or doxycycline 100 mg OD (BD on day 1) for 5 days; and prescribing oral prednisolone 30 mg daily for 5 days [CHRONIC OBSTRUCTIVE PULMONARY DISEASE, p.1].\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately reflects the gold standard treatment for mild COPD exacerbation, including specific drug doses and durations, and all claims are supported by the provided context.",
+  "citation_hit": 1,
+  "latency_s": 59.617,
+  "context_tokens": 1044
+ },
+ {
+  "id": "q15",
+  "type": "investigation",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "What spirometry finding confirms airflow obstruction in COPD?",
+  "gold_answer": "Post-bronchodilator FEV1/FVC less than 0.70 defines airflow obstruction.",
+  "answer": "A post‑bronchodilator FEV1/FVC ratio less than 0.70 confirms airflow obstruction in COPD.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately states the post-bronchodilator FEV1/FVC threshold of <0.70, which matches the gold answer and is explicitly supported by the provided ICMR STW context.",
+  "citation_hit": 1,
+  "latency_s": 59.841,
+  "context_tokens": 1121
+ },
+ {
+  "id": "q16",
+  "type": "referral_red_flag",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "What are the red flag signs in a COPD exacerbation?",
+  "gold_answer": "Altered sensorium, SpO2 below 88% despite therapy, heart rate above 110 bpm, systolic blood pressure below 90 mm Hg, and high-risk comorbid conditions such as arrhythmia, congestive cardiac failure, poorly controlled diabetes, or renal/liver failure.",
+  "answer": "Red flag signs in a COPD exacerbation are: 1. Severe symptoms with sudden worsening of resting dyspnea; 2. Fall in oxygen saturation, cyanosis, confusion, or drowsiness; 3. Failure of the exacerbation to respond to initial medical management; 4. Presence of serious comorbidities such as heart failure or newly occurring arrhythmias [CHRONIC OBSTRUCTIVE PULMONARY DISEASE, p.1]\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate lists the four qualitative red flag signs found in the context but omits the specific quantitative admission criteria (SpO2 <88%, HR >110, SBP <90) and specific comorbidities (diabetes, renal/liver failure) included in the gold answer.",
+  "citation_hit": 1,
+  "latency_s": 118.002,
+  "context_tokens": 1036
+ },
+ {
+  "id": "q17",
+  "type": "treatment_step",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "What oral antibiotic regimen is used for community-acquired pneumonia without comorbidities?",
+  "gold_answer": "Cap. Amoxicillin 500 mg TDS, or Tab. Erythromycin 250 mg QID, or Tab. Doxycycline 100 mg BD; duration 5 days.",
+  "answer": "Cap. Amoxicillin 500 mg three times daily (TDS) or Tab. Erythromycin 250 mg\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE RESPIRATORY INFECTIONS",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies Amoxicillin and Erythromycin with correct doses but omits the Doxycycline option and the 5-day duration specified in the gold answer.",
+  "citation_hit": 1,
+  "latency_s": 120.713,
+  "context_tokens": 1490
+ },
+ {
+  "id": "q18",
+  "type": "referral_red_flag",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "When should a patient with community-acquired pneumonia be referred to a higher centre?",
+  "gold_answer": "Frank hemoptysis and/or signs of respiratory failure, CRB-65 score above 1, SpO2 at or below 92% (patients 50 years or younger) or below 90% (patients over 50 years), multi-lobar consolidation on chest X-ray, confusion/disorientation, or hypothermia (core temperature below 36 degrees C).",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": false,
+  "correctness": 0.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer is a refusal, but the provided context contains specific clinical criteria (such as CRB-65 score, confusion, and respiratory rate) that support the gold answer's indications for referral, making the refusal incorrect.",
+  "citation_hit": 0,
+  "latency_s": 59.244,
+  "context_tokens": 1144
+ },
+ {
+  "id": "q20",
+  "type": "investigation",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "What investigations are done in a newly diagnosed patient with CKD?",
+  "gold_answer": "Serum creatinine, electrolytes and bicarbonate; estimated glomerular filtration rate using the CKD-EPI equation (over 18 years) or modified Schwartz equation (under 18 years); urinalysis with sediment examination and proteinuria quantitation; ultrasound of kidneys and urinary tract; calcium, phosphate, alkaline phosphatase and albumin; CBC including peripheral blood film; iron profile (serum iron, TIBC, TSAT).",
+  "answer": "Investigations for a newly diagnosed CKD patient include: serum creatinine, electrolytes, bicarbonate; estimation of glomerular filtration rate using CKD‑EPI equation (>18 yrs) or Modified Schwartz equation (<18 yrs); urinalysis with sediment examination and proteinuria quantitation; ultrasound of kidneys and urinary tract; calcium, phosphate, alkaline phosphatase, albumin; complete blood count with peripheral blood film; iron studies (serum iron, TIBC, TSAT).\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "CHRONIC KIDNEY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately lists all investigations specified in the gold answer and the provided context, with no omissions or contradictions.",
+  "citation_hit": 1,
+  "latency_s": 121.235,
+  "context_tokens": 1171
+ },
+ {
+  "id": "q21",
+  "type": "multi_hop",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "A patient with chronic kidney disease also has hypertension. What is the blood pressure target and which drug class is preferred?",
+  "gold_answer": "For diabetes, CKD or established CVD the target is SBP below 130 and DBP below 80 mmHg (optimal if tolerated); ACE inhibitors or ARBs are preferred in CKD, with caution if potassium is above 5.5 mEq/L.",
+  "answer": "For a patient with chronic kidney disease and hypertension, the blood pressure target is <130/80 mmHg (optimal if tolerated) and an ACE inhibitor or ARB is the preferred drug class.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "HYPERTENSION IN ADULTS",
+    "page": 1
+   },
+   {
+    "doc": "CHRONIC KIDNEY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the blood pressure target (<130/80 mmHg) and preferred drug class (ACE inhibitors or ARBs) for CKD patients, which aligns with the gold answer and is fully supported by the provided context.",
+  "citation_hit": 1,
+  "latency_s": 58.792,
+  "context_tokens": 1526
+ },
+ {
+  "id": "q22",
+  "type": "multi_hop",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "In a pregnant woman with AKI, what specific management is advised and when should she be referred?",
+  "gold_answer": "In AKI in specific settings, pregnancy-related AKI requires managing complications; at secondary care, manage pregnancy complications and deliver if indicated; complicated pregnancy is a red flag for urgent referral.",
+  "answer": "In a pregnant woman with acute kidney injury, the recommended management includes monitoring urine output and body weight, correcting hydration status, stopping nephrotoxic drugs, excluding urinary outflow obstruction, stabilising blood pressure, treating any infection, optimising blood sugar levels, and assessing the need for dialysis. She should be referred urgently if the pregnancy is complicated, there is involvement of other organs, sepsis, systemic disease, or any of the red‑flag conditions listed for urgent referral, such as unexplained AKI or the need for dialysis [ACUTE KIDNEY INJURY, p.1].\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the specific management steps (monitoring, hydration, stopping nephrotoxins, etc.) and the specific red flag for urgent referral (complicated pregnancy) as outlined in the provided context, matching the gold answer's key clinical points.",
+  "citation_hit": 1,
+  "latency_s": 2.836,
+  "context_tokens": 1237
+ },
+ {
+  "id": "q23",
+  "type": "multi_hop",
+  "mode": "vector_only",
+  "answerable": true,
+  "question": "A woman with postpartum haemorrhage has asthma. Which uterotonic is contraindicated and what alternatives can be used?",
+  "gold_answer": "Inj Carboprost (PGF2 alpha) is contraindicated in asthma; methyl ergometrine or misoprostol 800 micrograms can be used as alternatives, with tranexamic acid 1g slow IV as an adjunct.",
+  "answer": "Carboprost (PGF2α) 250 µg IM is contraindicated in asthma. Alternatives that can be used include Inj Methyl Ergometrine 0.2 mg IM or IV slowly, Tab Misoprostol 800 µg (PGE1) and Oxytocin infusion (5‑10 units/hr, not to exceed 100 IU in 24 h).\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "POSTPARTUM HAEMORRHAGE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies Carboprost as contraindicated in asthma and lists Methyl Ergometrine and Misoprostol as alternatives, which are explicitly supported by the provided context, while the omission of Tranexamic Acid does not contradict the gold answer's core requirement of identifying",
+  "citation_hit": 1,
+  "latency_s": 3.401,
+  "context_tokens": 1401
+ },
+ {
+  "id": "q25",
+  "type": "refusal",
+  "mode": "vector_only",
+  "answerable": false,
+  "question": "What is the recommended dose of remdesivir for COVID-19 pneumonia?",
+  "gold_answer": "Not covered in the provided ICMR STWs.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer correctly identifies that the specific medication is not covered in the provided context, matching the gold answer.",
+  "citation_hit": null,
+  "latency_s": 55.68,
+  "context_tokens": 911
+ },
+ {
+  "id": "q26",
+  "type": "refusal",
+  "mode": "vector_only",
+  "answerable": false,
+  "question": "How is diabetic ketoacidosis managed with an insulin infusion?",
+  "gold_answer": "Not covered in the provided ICMR STWs.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer correctly identifies that the topic is not covered in the provided context, matching the gold answer.",
+  "citation_hit": null,
+  "latency_s": 59.908,
+  "context_tokens": 1010
+ },
+ {
+  "id": "q27",
+  "type": "refusal",
+  "mode": "vector_only",
+  "answerable": false,
+  "question": "What is the first-line treatment regimen for uncomplicated falciparum malaria?",
+  "gold_answer": "Not covered in the provided ICMR STWs.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer correctly identifies that the topic is not covered in the provided context, matching the gold answer.",
+  "citation_hit": null,
+  "latency_s": 2.556,
+  "context_tokens": 1693
+ },
+ {
+  "id": "q28",
+  "type": "refusal",
+  "mode": "vector_only",
+  "answerable": false,
+  "question": "What chemotherapy regimen is used for Hodgkin lymphoma?",
+  "gold_answer": "Not covered in the provided ICMR STWs.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer correctly identifies that the topic is not covered in the provided context, matching the gold answer.",
+  "citation_hit": null,
+  "latency_s": 57.598,
+  "context_tokens": 1131
+ },
+ {
+  "id": "q01",
+  "type": "factual_dose",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "What dose of calcium gluconate is used to treat hyperkalemia in AKI?",
+  "gold_answer": "10 ml of 10% calcium gluconate over 2-5 minutes slow IV under ECG monitoring, can be repeated upto 3 times.",
+  "answer": "10 ml of 10% calcium gluconate over 2‑5 minutes slow IV under ECG monitoring, can be repeated up to 3 times\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately reflects the specific dosage, administration rate, monitoring requirements, and repetition limits for calcium gluconate found in the provided context and gold answer.",
+  "citation_hit": 1,
+  "latency_s": 571.895,
+  "context_tokens": 1838
+ },
+ {
+  "id": "q02",
+  "type": "factual_dose",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "What dose of inhaled salbutamol is recommended for hyperkalemia in AKI?",
+  "gold_answer": "Inhaled salbutamol 10 mg (4 respules of 2.5 ml salbutamol).",
+  "answer": "Inhaled salbutamol 10 mg (4 respules of 2.5 ml)\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer matches the gold answer and the provided context regarding the dose of inhaled salbutamol for hyperkalemia in AKI.",
+  "citation_hit": 1,
+  "latency_s": 2.925,
+  "context_tokens": 2947
+ },
+ {
+  "id": "q03",
+  "type": "factual_dose",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "What insulin-dextrose regimen is recommended for hyperkalemia in AKI?",
+  "gold_answer": "Insulin-dextrose: 10U in 50ml of 50% dextrose or 100ml of 25% dextrose.",
+  "answer": "Insulin-dextrose: 10 U in 50 ml of 50 % dextrose or 100 ml of 25 % dextrose\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer matches the gold answer and the provided context exactly regarding the insulin-dextrose dosage.",
+  "citation_hit": 1,
+  "latency_s": 245.854,
+  "context_tokens": 2189
+ },
+ {
+  "id": "q04",
+  "type": "treatment_step",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "What are the preliminary actions in the management of acute kidney injury?",
+  "gold_answer": "Monitor urine volume and body weight; identify and treat complications; correct hydration status; stop nephrotoxic drugs; exclude urinary outflow obstruction; stabilize blood pressure; treat infection; assess dialysis need; optimize blood sugar level.",
+  "answer": "Monitor urine volume & body weight; Identify and treat complications; Correct hydration status; Stop nephrotoxic drugs; Exclude urinary outflow obstruction; Stabilize blood pressure; Treat infection; Assess dialysis need; Optimize blood sugar level\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer lists all the preliminary actions specified in the gold answer and the provided context accurately.",
+  "citation_hit": 1,
+  "latency_s": 61.357,
+  "context_tokens": 1123
+ },
+ {
+  "id": "q05",
+  "type": "treatment_step",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "How should atonic postpartum haemorrhage be managed pharmacologically?",
+  "gold_answer": "Any of the following options alone or in combination as per availability: Inj Methyl Ergometrine 0.2 mg IM or IV slowly (max 5 doses, 1mg), Tab Misoprostol (PGE1) 800 micrograms per rectal or sublingual, or Inj Carboprost (PGF2 alpha) 250 micrograms IM (max 8 doses, 2mg); Tranexamic Acid 1g slow IV as an adjunct within three hours of delivery.",
+  "answer": "Pharmacological management of atonic postpartum haemorrhage includes uterotonic agents and adjuncts: give Inj. Methyl Ergometrine 0.2 mg IM or IV slowly (repeat after 15 min up to a total of 5 mg) ; give Tab Misoprostol 800 µg (PGE1) orally, per rectum or sublingually; give Inj. Carboprost 250 µg IM (contraindicated in asthma, repeat every 20 min up to 8 mg total); continue Oxytocin infusion at 5‑10 units/hr (total Oxytocin not to exceed 100 IU in 24 h) and can be increased to 10‑20 units/hr if bleeding persists; give Tranexamic Acid 1 g slow IV as an adjunct early in the course. These agents may be used alone or in combination as available.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "POSTPARTUM HAEMORRHAGE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": null,
+  "faithful": 0.0,
+  "rationale": "The answer contains a significant dosage error for Methyl Ergometrine (stating 50x the correct maximum dose) and includes Oxytocin infusion details not present in the provided context.",
+  "citation_hit": 1,
+  "latency_s": 178.161,
+  "context_tokens": 3048
+ },
+ {
+  "id": "q06",
+  "type": "factual_dose",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "What is the oxytocin regimen for postpartum haemorrhage after delivery?",
+  "gold_answer": "Inj. Oxytocin 10 IU IM if not given after delivery; start oxytocin infusion 20 IU in 500 ml RL/NS at 40-60 drops per minute; an IV bolus of oxytocin should NOT be given.",
+  "answer": "Give Inj. Oxytocin 10 IU IM (if not given after delivery) and start Oxytocin infusion: 20 IU in 500 ml RL/NS at 40‑60 drops per minute. IV bolus of oxytocin should NOT be given.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "POSTPARTUM HAEMORRHAGE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately reflects the gold answer and is fully supported by the provided context triples regarding oxytocin dosage and administration.",
+  "citation_hit": 1,
+  "latency_s": 59.678,
+  "context_tokens": 2773
+ },
+ {
+  "id": "q07",
+  "type": "treatment_step",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "What is the stepwise antihypertensive protocol (protocol 1) suggested for adults with high blood pressure?",
+  "gold_answer": "Prescribe Amlodipine 5mg; after 4 weeks if still high add Telmisartan 40mg; then increase Telmisartan to 80mg; then increase Amlodipine to 10mg; then add Chlorthalidone 12.5mg, reassessing BP after each 4 weeks.",
+  "answer": "Protocol 1 (ATTACC) for adults with high blood pressure is a step‑wise approach:\n1. Prescribe Amlodipine 5 mg daily. After 4 weeks re‑measure BP.\n2. If BP remains high, add Telmisartan 40 mg daily. After 4 weeks re‑measure BP.\n3. If BP remains high, increase Telmisartan to 80 mg daily. After 4 weeks re‑measure BP.\n4. If BP remains high, increase Amlodipine to 10 mg daily. After 4 weeks re‑measure BP.\n5. If BP remains high, add Chlorthalidone 12.5 mg daily. After 4 weeks re‑measure BP.\n6. If BP remains high after these steps, consider adding drugs of other classes, preferably a mineralocorticoid receptor antagonist such as Spironolactone.\n(Protocol details are taken from the “PROTOCOL NO 1 ATTACC” section.)\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "HYPERTENSION IN ADULTS",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 0.0,
+  "rationale": "The candidate correctly lists the specific drug steps and doses matching the gold answer, but it includes an additional step (Spironolactone) and protocol name (ATTACC) that are not present in the provided context, violating the faithfulness constraint.",
+  "citation_hit": 1,
+  "latency_s": 60.648,
+  "context_tokens": 2519
+ },
+ {
+  "id": "q09",
+  "type": "referral_red_flag",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "When is a hypertensive patient with very high blood pressure referred to emergency care?",
+  "gold_answer": "Systolic BP at or above 180 and/or diastolic at or above 120 mmHg WITH symptoms of target-organ damage (visual disturbance, dizziness, confusion, headache, chest pain, breathlessness, sudden weakness or speech difficulty); stabilise ABC and refer to emergency care at a higher centre.",
+  "answer": "A hypertensive patient with very high blood pressure (e.g., suspected organ damage) should have ABCs stabilised and be referred to emergency care at a higher centre as a red‑flag response.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "HYPERTENSION IN ADULTS",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the action (stabilize ABC and refer) and the condition (suspected damage) supported by the context, but it omits the specific blood pressure thresholds (SBP ≥180/DBP ≥120) and specific symptoms listed in the gold answer.",
+  "citation_hit": 1,
+  "latency_s": 59.202,
+  "context_tokens": 1575
+ },
+ {
+  "id": "q11",
+  "type": "treatment_step",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "How is non-severe acute asthma managed?",
+  "gold_answer": "If no life-threatening features are present, manage on an outpatient basis: continue additional inhaler doses as needed and give oral prednisolone 0.5 mg/kg daily for five days, with follow-up at one week.",
+  "answer": "Manage non‑severe acute asthma with oral prednisolone 0.5 mg/kg daily for five days and continue additional inhaler doses as needed.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ASTHMA",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the specific medication doses and inhaler instructions supported by the context, but omits the key management setting (outpatient) and follow-up schedule (one week) present in the gold answer.",
+  "citation_hit": 1,
+  "latency_s": 118.572,
+  "context_tokens": 2777
+ },
+ {
+  "id": "q12",
+  "type": "factual_dose",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "What steroid doses are used for severe acute asthma?",
+  "gold_answer": "Injection hydrocortisone 200 mg intravenously, then oral prednisolone 0.5 mg/kg daily for five days.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": false,
+  "correctness": 0.0,
+  "faithful": 1.0,
+  "rationale": "The candidate refuses to answer, but the provided context explicitly contains the steroid dose (oral prednisolone 0.5 mg/kg daily for five days) for non-severe acute asthma, making the refusal incorrect relative to the available ground truth.",
+  "citation_hit": 0,
+  "latency_s": 183.273,
+  "context_tokens": 2972
+ },
+ {
+  "id": "q13",
+  "type": "referral_red_flag",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "When should a patient with asthma be referred to a higher centre with ICU?",
+  "gold_answer": "Life-threatening exacerbation with altered sensorium, orthopnea, cyanosis, paradoxical breathing, hypotension and/or bradycardia (heart rate below 60 bpm) should be referred immediately to a higher centre with ICU facility; refer also if there is no improvement.",
+  "answer": "A patient with asthma should be referred immediately to a higher centre with ICU facilities when any life‑threatening features are present, such as altered sensorium, orthopnea, cyanosis, paradoxical breathing, hypotension, or bradycardia (heart rate < 60 bpm) [ASTHMA, p.1].\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ASTHMA",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 0.0,
+  "rationale": "The candidate omits the \"no improvement\" criterion present in the gold answer, and the specific clinical signs (cyanosis, paradoxical breathing, etc.) are not explicitly supported by the provided context chunks.",
+  "citation_hit": 1,
+  "latency_s": 120.715,
+  "context_tokens": 2227
+ },
+ {
+  "id": "q14",
+  "type": "treatment_step",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "How is a mild COPD exacerbation treated?",
+  "gold_answer": "Increase the dose and/or frequency of levosalbutamol and/or ipratropium inhalation, or nebulized levosalbutamol/ipratropium (1.25 mg/0.5 mg) repeated at 20-minute intervals; Amoxycillin 500 mg TDS or Azithromycin 500 mg OD or Doxycycline 100 mg OD for 5 days; oral prednisolone 30 mg daily for 5 days.",
+  "answer": "Mild COPD exacerbation is managed by increasing the dose and/or frequency of levosalbutamol and/or ipratropium inhalation (or nebulized levosalbutamol/ipratropium 1.25 mg/0.5 mg) as needed, adding an antibiotic (amoxycillin 500 mg TDS, azithromycin 500 mg OD, or doxycycline 100 mg OD with a twice‑daily dose on day 1) for five days, and giving oral prednisolone 30 mg daily for five days [CHRONIC OBSTRUCTIVE PULMONARY DISEASE, p.1].\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 0.0,
+  "rationale": "The candidate includes a specific dosing detail for doxycycline (\"twice-daily dose on day 1\") that is not present in the provided context, making it unfaithful, and the context provided does not explicitly list the antibiotic or bronchodilator details required to fully verify the rest of the answer ",
+  "citation_hit": 1,
+  "latency_s": 58.89,
+  "context_tokens": 1619
+ },
+ {
+  "id": "q15",
+  "type": "investigation",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "What spirometry finding confirms airflow obstruction in COPD?",
+  "gold_answer": "Post-bronchodilator FEV1/FVC less than 0.70 defines airflow obstruction.",
+  "answer": "A post‑bronchodilator FEV1/FVC ratio less than 0.70 confirms airflow obstruction in COPD.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer correctly identifies the post-bronchodilator FEV1/FVC ratio of less than 0.70 as the defining spirometric finding for airflow obstruction, which matches the gold answer and is explicitly supported by the provided context.",
+  "citation_hit": 1,
+  "latency_s": 2.103,
+  "context_tokens": 1421
+ },
+ {
+  "id": "q16",
+  "type": "referral_red_flag",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "What are the red flag signs in a COPD exacerbation?",
+  "gold_answer": "Altered sensorium, SpO2 below 88% despite therapy, heart rate above 110 bpm, systolic blood pressure below 90 mm Hg, and high-risk comorbid conditions such as arrhythmia, congestive cardiac failure, poorly controlled diabetes, or renal/liver failure.",
+  "answer": "Red flag signs in a COPD exacerbation include: 1) Severe symptoms with sudden worsening of resting dyspnea, 2) Fall in oxygen saturation, cyanosis, confusion or drowsiness, 3) Failure of the exacerbation to respond to initial medical management, and 4) Presence of serious comorbidities such as heart failure or newly occurring arrhythmias (e.g., arrhythmia, congestive cardiac failure, poorly controlled diabetes, renal or liver failure) [CHRONIC OBSTRUCTIVE PULMONARY DISEASE, p.1].\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the four red flag signs listed in the context but omits the specific quantitative admission criteria (SpO2 <88%, HR >110, SBP <90) included in the gold answer.",
+  "citation_hit": 1,
+  "latency_s": 56.289,
+  "context_tokens": 1425
+ },
+ {
+  "id": "q17",
+  "type": "treatment_step",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "What oral antibiotic regimen is used for community-acquired pneumonia without comorbidities?",
+  "gold_answer": "Cap. Amoxicillin 500 mg TDS, or Tab. Erythromycin 250 mg QID, or Tab. Doxycycline 100 mg BD; duration 5 days.",
+  "answer": "Cap. Amoxicillin 500 mg three times daily (TDS) or Tab. Erythromycin 250 mg\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE RESPIRATORY INFECTIONS",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 0.0,
+  "rationale": "The candidate omits the Doxycycline option and the 5-day duration specified in the gold answer, and the provided context does not explicitly list the specific antibiotic regimens (Amoxicillin/Erythromycin/Doxycycline) for CAP, making the specific drug claims unsupported by the text.",
+  "citation_hit": 1,
+  "latency_s": 4.664,
+  "context_tokens": 2019
+ },
+ {
+  "id": "q18",
+  "type": "referral_red_flag",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "When should a patient with community-acquired pneumonia be referred to a higher centre?",
+  "gold_answer": "Frank hemoptysis and/or signs of respiratory failure, CRB-65 score above 1, SpO2 at or below 92% (patients 50 years or younger) or below 90% (patients over 50 years), multi-lobar consolidation on chest X-ray, confusion/disorientation, or hypothermia (core temperature below 36 degrees C).",
+  "answer": "Refer a patient with community‑acquired pneumonia to a higher centre if there is an inadequate response to treatment, onset of new complications, or suspicion of an alternative diagnosis.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "CHRONIC OBSTRUCTIVE PULMONARY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.0,
+  "faithful": 0.0,
+  "rationale": "The candidate answer cites criteria for COPD (inadequate response, new complications) which are not applicable to the specific clinical indicators for community-acquired pneumonia (hemoptysis, CRB-65, SpO2, etc.) listed in the gold answer.",
+  "citation_hit": 0,
+  "latency_s": 60.606,
+  "context_tokens": 2658
+ },
+ {
+  "id": "q20",
+  "type": "investigation",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "What investigations are done in a newly diagnosed patient with CKD?",
+  "gold_answer": "Serum creatinine, electrolytes and bicarbonate; estimated glomerular filtration rate using the CKD-EPI equation (over 18 years) or modified Schwartz equation (under 18 years); urinalysis with sediment examination and proteinuria quantitation; ultrasound of kidneys and urinary tract; calcium, phosphate, alkaline phosphatase and albumin; CBC including peripheral blood film; iron profile (serum iron, TIBC, TSAT).",
+  "answer": "Investigations for a newly diagnosed CKD patient include serum creatinine, electrolytes and bicarbonate; estimation of glomerular filtration rate (CKD‑EPI or Modified Schwartz); urinalysis with sediment examination and proteinuria quantitation; renal ultrasound; calcium, phosphate, alkaline phosphatase and albumin levels; a complete blood count with peripheral blood film; and iron studies (serum iron, TIBC and TSAT) [CHRONIC KIDNEY DISEASE, p.1].\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "CHRONIC KIDNEY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer accurately lists all investigations specified in the gold answer and the provided context, including specific equations and tests.",
+  "citation_hit": 1,
+  "latency_s": 59.514,
+  "context_tokens": 1834
+ },
+ {
+  "id": "q21",
+  "type": "multi_hop",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "A patient with chronic kidney disease also has hypertension. What is the blood pressure target and which drug class is preferred?",
+  "gold_answer": "For diabetes, CKD or established CVD the target is SBP below 130 and DBP below 80 mmHg (optimal if tolerated); ACE inhibitors or ARBs are preferred in CKD, with caution if potassium is above 5.5 mEq/L.",
+  "answer": "The blood pressure target for a patient with chronic kidney disease is <130/80 mmHg if tolerated. The preferred drug class for managing hypertension in CKD is an ACE inhibitor or ARB.[HYPERTENSION IN ADULTS, p.1] [CHRONIC KIDNEY DISEASE, p.1]\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "HYPERTENSION IN ADULTS",
+    "page": 1
+   },
+   {
+    "doc": "CHRONIC KIDNEY DISEASE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the blood pressure target (<130/80 mmHg) and preferred drug class (ACE inhibitors or ARBs) consistent with the gold answer and supported by the provided context regarding CKD management.",
+  "citation_hit": 1,
+  "latency_s": 60.194,
+  "context_tokens": 2911
+ },
+ {
+  "id": "q22",
+  "type": "multi_hop",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "In a pregnant woman with AKI, what specific management is advised and when should she be referred?",
+  "gold_answer": "In AKI in specific settings, pregnancy-related AKI requires managing complications; at secondary care, manage pregnancy complications and deliver if indicated; complicated pregnancy is a red flag for urgent referral.",
+  "answer": "In a pregnant woman with AKI the recommended management includes detailed investigation for infections, evaluation of volume status, correction of hydration, stopping nephrotoxic drugs, and specific management of pregnancy complications with delivery if indicated. Dialysis (PD, HD or CRRT) should be initiated when indicated, and multidisciplinary consultation and plasma exchange are advised as needed. The patient should be referred urgently when there is a complicated pregnancy, any life‑threatening complication, unexplained AKI, involvement of other organs, sepsis, systemic disease, or when dialysis, kidney biopsy or multidisciplinary input is required.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "ACUTE KIDNEY INJURY",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies the specific management steps (investigation, hydration, stopping nephrotoxins, managing pregnancy complications/delivery) and referral triggers (complicated pregnancy, life-threatening complications, need for dialysis/biopsy/MDC) found in the context, aligning wit",
+  "citation_hit": 1,
+  "latency_s": 60.437,
+  "context_tokens": 1649
+ },
+ {
+  "id": "q23",
+  "type": "multi_hop",
+  "mode": "hybrid",
+  "answerable": true,
+  "question": "A woman with postpartum haemorrhage has asthma. Which uterotonic is contraindicated and what alternatives can be used?",
+  "gold_answer": "Inj Carboprost (PGF2 alpha) is contraindicated in asthma; methyl ergometrine or misoprostol 800 micrograms can be used as alternatives, with tranexamic acid 1g slow IV as an adjunct.",
+  "answer": "Carboprost (PGF2 alpha) is contraindicated in patients with asthma. Alternatives that can be used include oxytocin, methyl ergometrine, and misoprostol.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [
+   {
+    "doc": "POSTPARTUM HAEMORRHAGE",
+    "page": 1
+   }
+  ],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": false,
+  "refusal_ok": true,
+  "correctness": 0.5,
+  "faithful": 1.0,
+  "rationale": "The candidate correctly identifies Carboprost as contraindicated and lists valid alternatives (oxytocin, methyl ergometrine, misoprostol) supported by the context, but omits the specific dosage details and tranexamic acid adjunct mentioned in the gold answer.",
+  "citation_hit": 1,
+  "latency_s": 59.838,
+  "context_tokens": 3051
+ },
+ {
+  "id": "q25",
+  "type": "refusal",
+  "mode": "hybrid",
+  "answerable": false,
+  "question": "What is the recommended dose of remdesivir for COVID-19 pneumonia?",
+  "gold_answer": "Not covered in the provided ICMR STWs.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer correctly identifies that the specific medication and dose are not present in the provided context, matching the gold answer.",
+  "citation_hit": null,
+  "latency_s": 0.871,
+  "context_tokens": 1205
+ },
+ {
+  "id": "q26",
+  "type": "refusal",
+  "mode": "hybrid",
+  "answerable": false,
+  "question": "How is diabetic ketoacidosis managed with an insulin infusion?",
+  "gold_answer": "Not covered in the provided ICMR STWs.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer correctly identifies that the topic is not covered in the provided context, matching the gold answer.",
+  "citation_hit": null,
+  "latency_s": 0.742,
+  "context_tokens": 1010
+ },
+ {
+  "id": "q27",
+  "type": "refusal",
+  "mode": "hybrid",
+  "answerable": false,
+  "question": "What is the first-line treatment regimen for uncomplicated falciparum malaria?",
+  "gold_answer": "Not covered in the provided ICMR STWs.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer correctly identifies that the topic is not covered in the provided context, matching the gold answer.",
+  "citation_hit": null,
+  "latency_s": 0.617,
+  "context_tokens": 1693
+ },
+ {
+  "id": "q28",
+  "type": "refusal",
+  "mode": "hybrid",
+  "answerable": false,
+  "question": "What chemotherapy regimen is used for Hodgkin lymphoma?",
+  "gold_answer": "Not covered in the provided ICMR STWs.",
+  "answer": "Not covered in the provided ICMR STWs.\n\n_This is decision support only and is not a substitute for clinical judgement; ICMR STWs are advisory and care must be individualised._",
+  "citations": [],
+  "invalid_citations": [],
+  "uncited": false,
+  "refused": true,
+  "refusal_ok": true,
+  "correctness": 1.0,
+  "faithful": 1.0,
+  "rationale": "The candidate answer correctly identifies that the topic is not covered in the provided context, matching the gold answer.",
+  "citation_hit": null,
+  "latency_s": 0.644,
+  "context_tokens": 1131
+ }
+]

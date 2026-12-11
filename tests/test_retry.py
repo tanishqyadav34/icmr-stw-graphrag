@@ -65,7 +65,12 @@ class FakeClient:
 def _no_cache_no_throttle(monkeypatch):
     monkeypatch.setattr(llm, "_read_cache", lambda key: None)
     monkeypatch.setattr(llm, "_write_cache", lambda key, data: None)
-    monkeypatch.setattr(llm._THROTTLE, "acquire", lambda tokens: None)
+
+    class _DummyThrottle:
+        def acquire(self, tokens):
+            return None
+
+    monkeypatch.setattr(llm, "_throttle_for", lambda model: _DummyThrottle())
     monkeypatch.setattr(llm.time, "sleep", lambda s: None)
 
 
